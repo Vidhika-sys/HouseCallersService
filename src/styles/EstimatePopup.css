@@ -1,98 +1,176 @@
 .popup-overlay{
-    position:fixed;
-    inset:0;
-    background:rgba(0,0,0,.65);
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    z-index:9999;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.45);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
 }
 
 .popup-container{
-    width:90%;
-    max-width:900px;
-    background:#2F80ED;
-    padding:40px;
-    border-radius:15px;
-    position:relative;
-    animation:popup .10s ease;
+    width: 90%;
+    max-width: 900px;
+    padding: 45px;
+    position: relative;
+    border-radius: 24px;
+
+    /* Glass Effect */
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+
+    border: 1px solid rgba(255,255,255,0.35);
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.25),
+        inset 0 1px 1px rgba(255,255,255,.4);
+
+    animation: popup .35s ease;
 }
 
 .popup-container h2{
-    color:#fff;
-    margin-bottom:30px;
-    font-size:34px;
+    color: #fff;
+    margin-bottom: 30px;
+    font-size: 34px;
+    font-weight: 700;
+    text-align: center;
 }
 
 .close-btn{
-    position:absolute;
-    top:15px;
-    right:15px;
-    width:40px;
-    height:40px;
-    border:none;
-    border-radius:50%;
-    background:#fff;
-    cursor:pointer;
-    font-size:28px;
-    font-weight:bold;
+    position: absolute;
+    top: 18px;
+    right: 18px;
+
+    width: 42px;
+    height: 42px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(255,255,255,.25);
+    color: #fff;
+
+    backdrop-filter: blur(10px);
+
+    cursor: pointer;
+    font-size: 22px;
+    transition: .3s;
+}
+
+.close-btn:hover{
+    background: rgba(255,255,255,.45);
+    transform: rotate(90deg);
 }
 
 .estimate-form{
-    display:grid;
-    grid-template-columns:repeat(3,1fr);
-    gap:20px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
 }
 
 .estimate-form input,
 .estimate-form select{
-    height:55px;
-    border:none;
-    border-radius:8px;
-    padding:0 18px;
-    font-size:17px;
+
+    height: 55px;
+
+    border: 1px solid rgba(255,255,255,.35);
+
+    border-radius: 12px;
+
+    padding: 0 18px;
+
+    font-size: 16px;
+
+    background: rgba(255,255,255,.22);
+
+    color: white;
+
+    outline: none;
+
+    transition: .3s;
+}
+
+.estimate-form input::placeholder{
+    color: rgba(255,255,255,.85);
+}
+
+.estimate-form select{
+    color: white;
+}
+
+.estimate-form option{
+    color: black;
+}
+
+.estimate-form input:focus,
+.estimate-form select:focus{
+
+    border-color: #ffffff;
+
+    background: rgba(255,255,255,.3);
+
+    box-shadow: 0 0 15px rgba(255,255,255,.35);
 }
 
 .submit-btn{
-    grid-column:1/-1;
-    height:60px;
-    border:none;
-    background:#58A9FF;
-    color:#fff;
-    font-size:20px;
-    font-weight:600;
-    border-radius:8px;
-    cursor:pointer;
-    transition:.3s;
+
+    grid-column: 1/-1;
+
+    height: 60px;
+
+    border: none;
+
+    border-radius: 14px;
+
+    background: linear-gradient(135deg,#ff8a00,#ff5e62);
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .35s;
 }
 
 .submit-btn:hover{
-    background:#2575fc;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 12px 25px rgba(255,94,98,.35);
 }
 
 @keyframes popup{
+
     from{
-        transform:scale(.8);
-        opacity:0;
+        transform: translateY(40px) scale(.92);
+        opacity: 0;
     }
+
     to{
-        transform:scale(1);
-        opacity:1;
+        transform: translateY(0) scale(1);
+        opacity: 1;
     }
+
 }
 
 @media(max-width:768px){
 
-.estimate-form{
-    grid-template-columns:1fr;
-}
+    .estimate-form{
+        grid-template-columns:1fr;
+    }
 
-.popup-container{
-    padding:25px;
-}
+    .popup-container{
+        padding:30px 22px;
+    }
 
-.popup-container h2{
-    font-size:26px;
-}
+    .popup-container h2{
+        font-size:28px;
+    }
 
 }

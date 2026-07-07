@@ -1,0 +1,120 @@
+/* ================= CTA SECTION ================= */
+
+.cta-section {
+    width: 100%;
+    background: #f9a12d;
+    padding: clamp(50px, 8vw, 100px) 20px;
+    text-align: center;
+}
+
+.cta-content {
+    max-width: 900px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.cta-content h2 {
+    font-size: clamp(2rem, 5vw, 3.6rem);
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.cta-content p {
+    font-size: clamp(1rem, 2.2vw, 1.75rem);
+    color: #fff;
+    margin-bottom: 40px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+.cta-btn {
+    display: inline-block;
+    background: #fff;
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    padding: 16px 45px;
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+    background: #2d0d35;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ================= Large Desktop ================= */
+
+@media (min-width: 1400px) {
+
+    .cta-content {
+        max-width: 1000px;
+    }
+
+}
+
+/* ================= Laptop ================= */
+
+@media (max-width: 1024px) {
+
+    .cta-section {
+        padding: 70px 25px;
+    }
+
+}
+
+/* ================= Tablet ================= */
+
+@media (max-width: 768px) {
+
+    .cta-section {
+        padding: 60px 20px;
+    }
+
+    .cta-btn {
+        width: 100%;
+        max-width: 320px;
+        padding: 15px;
+    }
+
+}
+
+/* ================= Mobile ================= */
+
+@media (max-width: 480px) {
+
+    .cta-section {
+        padding: 50px 15px;
+    }
+
+    .cta-content h2 {
+        margin-bottom: 15px;
+    }
+
+    .cta-content p {
+        margin-bottom: 30px;
+    }
+
+    .cta-btn {
+        width: 100%;
+        max-width: 280px;
+    }
+
+}
+
+/* ================= Small Mobile ================= */
+
+@media (max-width: 360px) {
+
+    .cta-section {
+        padding: 40px 12px;
+    }
+
+}

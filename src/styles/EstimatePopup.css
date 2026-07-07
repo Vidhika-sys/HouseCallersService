@@ -1,0 +1,98 @@
+.popup-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.65);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.popup-container{
+    width:90%;
+    max-width:900px;
+    background:#2F80ED;
+    padding:40px;
+    border-radius:15px;
+    position:relative;
+    animation:popup .10s ease;
+}
+
+.popup-container h2{
+    color:#fff;
+    margin-bottom:30px;
+    font-size:34px;
+}
+
+.close-btn{
+    position:absolute;
+    top:15px;
+    right:15px;
+    width:40px;
+    height:40px;
+    border:none;
+    border-radius:50%;
+    background:#fff;
+    cursor:pointer;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.estimate-form{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.estimate-form input,
+.estimate-form select{
+    height:55px;
+    border:none;
+    border-radius:8px;
+    padding:0 18px;
+    font-size:17px;
+}
+
+.submit-btn{
+    grid-column:1/-1;
+    height:60px;
+    border:none;
+    background:#58A9FF;
+    color:#fff;
+    font-size:20px;
+    font-weight:600;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.submit-btn:hover{
+    background:#2575fc;
+}
+
+@keyframes popup{
+    from{
+        transform:scale(.8);
+        opacity:0;
+    }
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+@media(max-width:768px){
+
+.estimate-form{
+    grid-template-columns:1fr;
+}
+
+.popup-container{
+    padding:25px;
+}
+
+.popup-container h2{
+    font-size:26px;
+}
+
+}

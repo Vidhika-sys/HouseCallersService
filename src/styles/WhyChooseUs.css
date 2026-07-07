@@ -1,0 +1,88 @@
+.why-section{
+    padding:80px 10%;
+    background:#fff;
+}
+
+.why-title{
+    text-align:center;
+    font-size:55px;
+    color:#1d2746;
+    margin-bottom:20px;
+    font-weight:700;
+}
+
+.why-subtitle{
+    max-width:850px;
+    margin:auto;
+    text-align:center;
+    color:#666;
+    font-size:24px;
+    line-height:40px;
+    margin-bottom:50px;
+}
+
+.why-list{
+    max-width:900px;
+    margin:auto;
+}
+
+.why-card{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    background:#fff;
+    padding:25px 30px;
+    border-radius:18px;
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+    margin-bottom:25px;
+    transition:.3s;
+}
+
+.why-card:hover{
+    transform:translateY(-5px);
+    background-color:#4b1d60;
+    color:#fff;
+}
+
+.why-icon{
+    width:60px;
+    height:60px;
+    background:#f2edf7;
+    border-radius:15px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#4b1d60;
+    font-size:28px;
+    flex-shrink:0;
+}
+
+.why-card h4{
+    margin-bottom:8px;
+    font-size:28px;
+    color:#222;
+}
+
+.why-card p{
+    color:#666;
+    font-size:18px;
+    line-height:28px;
+}
+
+@media(max-width:768px){
+
+.why-title{
+    font-size:38px;
+}
+
+.why-subtitle{
+    font-size:18px;
+    line-height:30px;
+}
+
+.why-card{
+    flex-direction:column;
+    text-align:center;
+}
+
+}

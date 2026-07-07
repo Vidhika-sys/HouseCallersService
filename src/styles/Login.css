@@ -1,0 +1,468 @@
+/*====================================
+  LOGIN PAGE
+=====================================*/
+
+.login-page{
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:10px;
+    background:linear-gradient(135deg,#2b0238,#4a0d67,#6a1b9a);
+}
+
+.login-container{
+    width:100%;
+    max-width:1900px;
+    min-height:calc(100vh - 20px);
+    background:#fff;
+    overflow:hidden;
+    border-radius:0;
+    box-shadow:0 20px 45px rgba(0,0,0,.18);
+}
+
+/*====================================
+ LEFT SIDE
+=====================================*/
+
+.login-left{
+    background:#fff;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:45px;
+}
+
+.login-content{
+    width:100%;
+    max-width:470px;
+}
+
+.login-content img{
+    width:90px;
+}
+
+.login-content h2{
+    margin-top:20px;
+    font-size:42px;
+    font-weight:700;
+    color:#32103d;
+}
+
+.login-content p{
+    color:#666;
+    margin-bottom:30px;
+}
+
+/*====================================
+ FORM
+=====================================*/
+
+.login-content form{
+    margin-top:20px;
+}
+
+.form-label{
+    font-weight:600;
+    color:#333;
+    margin-bottom:8px;
+}
+
+.input-group{
+    margin-bottom:18px;
+}
+
+.input-group-text{
+    background:#fff;
+    border-right:none;
+    border-radius:12px 0 0 12px;
+}
+
+.form-control{
+    height:54px;
+    border-left:none;
+    border-radius:0 12px 12px 0;
+}
+
+.form-control:focus{
+    box-shadow:none;
+    border-color:#6a11cb;
+}
+
+.btn-light{
+    border-left:none;
+    border-radius:0 12px 12px 0;
+}
+
+/*====================================
+ BUTTON
+=====================================*/
+
+.btn-login{
+    width:100%;
+    height:56px;
+    border:none;
+    border-radius:14px;
+    background: linear-gradient(90deg, #2E0F33 0%, #3A1542 50%, #4A1E52 100%);
+    color: #fff !important;
+    font-size:17px;
+    font-weight:600;
+    transition:.3s;
+}
+.btn-login:hover,
+.btn-login:focus,
+.btn-login:active {
+    color: #fff !important;
+}
+
+.btn-login:hover{
+    transform:translateY(-2px);
+    box-shadow:0 10px 20px rgba(0,0,0,.18);
+}
+
+/*====================================
+ DIVIDER
+=====================================*/
+
+.divider{
+    display:flex;
+    align-items:center;
+    margin:28px 0;
+}
+
+.divider::before,
+.divider::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:#ddd;
+}
+
+.divider span{
+    margin:0 14px;
+    color:#888;
+    font-size:14px;
+}
+
+.btn-outline-secondary{
+    height:52px;
+    border-radius:12px;
+    background: linear-gradient(90deg, #2E0F33 0%, #3A1542 50%, #4A1E52 100%);
+    color: #fff !important;
+
+}
+/*====================================
+ RIGHT PANEL
+=====================================*/
+
+.login-right{
+    position:relative;
+    min-height:100vh;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+}
+
+/* Purple Overlay */
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background :#5A1E52;
+    z-index:1;
+}
+
+/* Main Content */
+
+.content{
+    position:relative;
+    z-index:2;
+    width:100%;
+    height:100%;
+    padding:60px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    color:#fff;
+}
+
+/*====================================
+ SLIDER BUTTONS
+=====================================*/
+
+.slider-buttons{
+    display:flex;
+    justify-content:flex-end;
+    gap:12px;
+}
+
+.slider-buttons button{
+    width:46px;
+    height:46px;
+    border:none;
+    border-radius:50%;
+    background:#4A1E52;
+    color:#fff;
+    font-size:18px;
+    transition:.3s;
+    backdrop-filter:blur(8px);
+}
+
+.slider-buttons button:hover{
+    background:#fff;
+    color:#4A1E52;
+    transform:scale(1.08);
+}
+
+/*====================================
+ HERO TEXT
+=====================================*/
+
+.hero-content{
+    max-width:600px;
+    margin-top:auto;
+    margin-bottom:auto;
+}
+
+.hero-content h1{
+    font-size:58px;
+    font-weight:700;
+    line-height:1.15;
+    color:#fff;
+    margin-bottom:22px;
+}
+
+.hero-content p{
+    font-size:19px;
+    line-height:1.8;
+    color:rgba(255,255,255,.9);
+    max-width:520px;
+}
+
+/*====================================
+ SLIDER DOTS
+=====================================*/
+
+.dots{
+    display:flex;
+    gap:12px;
+    margin-top:25px;
+}
+
+.dots span{
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    background:#4A1E52;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.dots span.active{
+    background:#fff;
+    width:34px;
+    border-radius:20px;
+}
+
+/*====================================
+ ANIMATION
+=====================================*/
+
+.hero-content,
+.slider-buttons,
+.dots{
+    animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+/*====================================
+ FEATURE BOX
+=====================================*/
+
+.feature-box{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+    margin-top:35px;
+    padding:18px 20px;
+    background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.18);
+    backdrop-filter:blur(10px);
+    border-radius:18px;
+}
+
+.feature-box .col{
+    text-align:center;
+    color:#fff;
+}
+
+.feature-box svg{
+    font-size:26px;
+    margin-bottom:10px;
+}
+
+.feature-box p{
+    font-size:13px;
+    font-weight:500;
+    margin:0;
+    line-height:1.4;
+}
+
+/*====================================
+ SIGNUP LINK
+=====================================*/
+
+.login-content a{
+    color:#4A1E52;;
+    font-weight:600;
+    transition:.3s;
+}
+
+.login-content a:hover{
+    color:#7A5CFF;
+    text-decoration:underline;
+}
+
+/*====================================
+ SOCIAL BUTTONS
+=====================================*/
+
+.btn-outline-secondary{
+    transition:.3s;
+}
+
+.btn-outline-secondary:hover{
+    background:#5B2EFF;
+    color:#fff;
+    border-color:#5B2EFF;
+    transform:translateY(-2px);
+}
+
+.btn-outline-secondary:hover svg{
+    color:#fff !important;
+}
+
+/*====================================
+ RESPONSIVE
+=====================================*/
+
+@media(max-width:1200px){
+
+    .hero-content h1{
+        font-size:48px;
+    }
+
+    .hero-content p{
+        font-size:17px;
+    }
+
+}
+
+@media(max-width:992px){
+
+    .login-left{
+        padding:35px;
+    }
+
+    .login-right{
+        min-height:550px;
+    }
+
+    .hero-content h1{
+        font-size:42px;
+    }
+
+    .content{
+        padding:40px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .login-right{
+        display:none;
+    }
+
+    .login-left{
+        min-height:auto;
+        padding:30px;
+    }
+
+    .login-container{
+        border-radius:18px;
+    }
+
+    .login-content{
+        max-width:100%;
+    }
+
+    .login-content h2{
+        font-size:32px;
+    }
+
+}
+
+@media(max-width:576px){
+
+    .login-page{
+        padding:15px;
+    }
+
+    .login-left{
+        padding:20px;
+    }
+
+    .login-content img{
+        width:75px;
+    }
+
+    .login-content h2{
+        font-size:28px;
+    }
+
+    .btn-login{
+        height:50px;
+    }
+
+    .btn-outline-secondary{
+        height:48px;
+        font-size:14px;
+    }
+
+}
+
+@media(max-width:420px){
+
+    .login-content h2{
+        font-size:24px;
+    }
+
+    .form-control{
+        height:48px;
+    }
+
+    .btn-login{
+        font-size:15px;
+    }
+
+}

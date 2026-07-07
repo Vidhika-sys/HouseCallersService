@@ -1,0 +1,166 @@
+/* ===========================
+   INVESTOR HERO SECTION
+=========================== */
+
+.investor-hero{
+    width: 100%;
+    min-height: 500px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay{
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(0, 0, 0, 0.55);
+
+    color: #fff;
+    text-align: center;
+
+    padding: 20px;
+}
+.overlay a{
+    color: #fff;
+    text-decoration: underline;
+}
+.overlay a:hover{
+    color: #f9a12d;
+    text-decoration: underline;
+}
+
+.overlay h1{
+    font-size: clamp(2.5rem, 6vw, 4.8rem);
+    font-weight: 700;
+    margin-bottom: 18px;
+    line-height: 1.2;
+}
+
+.overlay p{
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.overlay span{
+    color: #f9a12d;
+    font-weight: 600;
+}
+
+/* ===========================
+   Large Desktop (1440px+)
+=========================== */
+
+@media (min-width: 1440px){
+
+    .investor-hero{
+        min-height: 600px;
+    }
+
+    .overlay{
+        padding: 40px;
+    }
+
+}
+
+/* ===========================
+   Laptop (1024px)
+=========================== */
+
+@media (max-width: 1024px){
+
+    .investor-hero{
+        min-height: 450px;
+    }
+
+}
+
+/* ===========================
+   Tablet (768px)
+=========================== */
+
+@media (max-width: 768px){
+
+    .investor-hero{
+        min-height: 360px;
+    }
+
+    .overlay{
+        padding: 20px;
+    }
+
+    .overlay p{
+        gap: 6px;
+    }
+
+}
+
+/* ===========================
+   Large Mobile (576px)
+=========================== */
+
+@media (max-width: 576px){
+
+    .investor-hero{
+        min-height: 300px;
+    }
+
+    .overlay h1{
+        margin-bottom: 12px;
+    }
+
+    .overlay p{
+        font-size: 1rem;
+    }
+
+}
+
+/* ===========================
+   Small Mobile (425px)
+=========================== */
+
+@media (max-width: 425px){
+
+    .investor-hero{
+        min-height: 260px;
+    }
+
+    .overlay{
+        padding: 15px;
+    }
+
+}
+
+/* ===========================
+   Extra Small Devices (320px)
+=========================== */
+
+@media (max-width: 320px){
+
+    .investor-hero{
+        min-height: 230px;
+    }
+
+    .overlay h1{
+        font-size: 2rem;
+    }
+
+    .overlay p{
+        font-size: 0.9rem;
+    }
+
+}

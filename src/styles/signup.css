@@ -1,0 +1,309 @@
+/* ==========================================
+   SIGNUP PAGE
+========================================== */
+
+.signup-page {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background: linear-gradient(135deg, #2b0238, #4a0d67, #6a1b9a);
+}
+
+.signup-container {
+    width: 100%;
+    max-width: 1950px;
+    min-height: calc(100vh - 30px);
+    background: #fff;
+    border-radius: 0px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,.15);
+}
+
+/* ==========================================
+   LEFT PANEL
+========================================== */
+
+.signup-left {
+    background: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 45px;
+}
+
+.signup-content {
+    width: 100%;
+    max-width: 470px;
+}
+
+.signup-content img {
+    width: 180px;
+}
+
+.signup-content h2 {
+    margin-top: 25px;
+    font-size: 42px;
+    font-weight: 700;
+    color: #32103d;
+}
+
+.signup-content p {
+    color: #666;
+    margin-bottom: 28px;
+}
+
+/* ==========================================
+   FORM
+========================================== */
+
+.signup-content form {
+    margin-top: 20px;
+}
+
+.signup-content .form-label {
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.signup-content .input-group {
+    margin-bottom: 18px;
+}
+
+.signup-content .input-group-text {
+    background: #fff;
+    border-right: none;
+    border-radius: 12px 0 0 12px;
+}
+
+.signup-content .form-control {
+    border-left: none;
+    height: 54px;
+    border-radius: 0 12px 12px 0;
+}
+
+.signup-content .form-control:focus {
+    box-shadow: none;
+    border-color: #5A0E8B;
+}
+
+/* ==========================================
+   PASSWORD BUTTON
+========================================== */
+
+.password-btn {
+    width: 55px;
+    border: 1px solid #ddd;
+    border-left: none;
+    background: white;
+    border-radius: 0 12px 12px 0;
+    transition: .3s;
+}
+
+.password-btn:hover {
+    background: #f5f5f5;
+}
+
+/* ==========================================
+   TERMS
+========================================== */
+
+.form-check {
+    margin: 15px 0 25px;
+}
+
+.form-check-input {
+    cursor: pointer;
+}
+
+.form-check-label {
+    font-size: 14px;
+    color: #555;
+}
+
+.form-check-label a {
+    color: #5A0E8B;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.form-check-label a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+.btn-signup {
+    width: 100%;
+    height: 56px;
+    border: none;
+    border-radius: 14px;
+    background: linear-gradient(90deg, #2E0F33 0%, #3A1542 50%, #4A1E52 100%);
+    color: #fff !important;
+    font-size: 17px;
+    font-weight: 600;
+    transition: .35s;
+}
+
+.btn-signup:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 25px rgba(75,1,75,.35);
+}
+
+/* ==========================================
+   SOCIAL BUTTONS
+========================================== */
+
+.social-btn {
+    height: 52px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    background: linear-gradient(90deg, #2E0F33 0%, #3A1542 50%, #4A1E52 100%);
+    color: #fff !important;
+    /* background: white; */
+    transition: .3s;
+}
+
+.social-btn:hover {
+    border-color: #4A1E52;
+    color: #5A0E8B;
+}
+
+/* ==========================================
+   DIVIDER
+========================================== */
+
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #ddd;
+}
+
+.divider span {
+    margin: 0 15px;
+    color: #888;
+    font-size: 14px;
+}
+
+/* ==========================================
+   LOGIN LINK
+========================================== */
+
+.signup-footer {
+    margin-top: 28px;
+    text-align: center;
+}
+
+.signup-footer a {
+    color:#4A1E52 !important;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.signup-footer a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================
+   RIGHT PANEL
+========================================== */
+
+.signup-right {
+    position: relative;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition:.3s;
+}
+
+.signup-right::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(71,18,89,.55);
+}
+
+.signup-right .content {
+    position: relative;
+    z-index: 5;
+    width: 100%;
+    height: 100%;
+    padding: 60px;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width:992px){
+
+    .signup-left{
+        padding:35px;
+    }
+
+    .signup-content{
+        max-width:100%;
+    }
+
+    .signup-right{
+        min-height:550px;
+    }
+}
+
+@media (max-width:768px){
+
+    .signup-right{
+        display:none;
+    }
+
+    .signup-left{
+        min-height:auto;
+        padding:25px;
+    }
+
+    .signup-container{
+        border-radius:18px;
+    }
+
+    .signup-content h2{
+        font-size:32px;
+    }
+}
+
+@media (max-width:480px){
+
+    .signup-page{
+        padding:15px;
+    }
+
+    .signup-left{
+        padding:18px;
+    }
+
+    .signup-content img{
+        width:140px;
+    }
+
+    .signup-content h2{
+        font-size:28px;
+    }
+
+    .btn-signup{
+        height:50px;
+    }
+}

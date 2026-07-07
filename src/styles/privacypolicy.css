@@ -1,0 +1,201 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#f8f9fc;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Whole Page */
+
+.privacy-page{
+
+    padding-top:80px;
+}
+
+/* Hero Section */
+
+.privacy-hero{
+
+    position:relative;
+
+    width:100%;
+    height:350px;
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero-overlay{
+
+    position:absolute;
+    inset:0;
+    background:rgba(20,15,35,.58);
+}
+
+.hero-content{
+
+    position:relative;
+    z-index:2;
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+
+    font-size:65px;
+    font-weight:800;
+    margin-bottom:20px;
+}
+
+.breadcrumb{
+
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    font-size:18px;
+}
+
+.breadcrumb span:last-child{
+
+    color:#9d5cff;
+}
+
+/* Main Content */
+
+.privacy-container{
+
+    max-width:1200px;
+    margin:auto;
+    padding:70px 20px;
+}
+
+.policy-card{
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    padding:50px;
+
+    box-shadow:0 15px 45px rgba(0,0,0,.08);
+}
+
+.policy-card h2{
+
+    color:#102A63;
+
+    margin-top:35px;
+    margin-bottom:15px;
+
+    font-size:34px;
+}
+
+.policy-card h2:first-child{
+
+    margin-top:0;
+}
+
+.policy-card p{
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    color:#555;
+}
+
+.policy-card ul{
+
+    margin-top:15px;
+
+    padding-left:30px;
+}
+
+.policy-card li{
+
+    margin-bottom:12px;
+
+    color:#444;
+
+    font-size:18px;
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.hero-content h1{
+
+font-size:48px;
+
+}
+
+.policy-card{
+
+padding:35px;
+
+}
+
+.policy-card h2{
+
+font-size:28px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.privacy-page{
+
+padding-top:70px;
+
+}
+
+.privacy-hero{
+
+height:270px;
+
+}
+
+.hero-content h1{
+
+font-size:36px;
+
+}
+
+.breadcrumb{
+
+font-size:15px;
+
+}
+
+.policy-card{
+
+padding:25px;
+
+}
+
+.policy-card h2{
+
+font-size:24px;
+
+}
+
+.policy-card p,
+.policy-card li{
+
+font-size:16px;
+
+}
+
+}
